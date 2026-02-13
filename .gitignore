@@ -1,0 +1,12 @@
+# Ignore Python generated files
+__pycache__/
+*.py[cod]
+
+# Ignore large data and model files
+models/*.keras
+Data/
+assets/
+
+# Ignore virtual environments (if you have one deeper in)
+venv/
+.env
